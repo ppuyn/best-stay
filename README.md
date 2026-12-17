@@ -1,8 +1,8 @@
 # What makes the best stay?
 
-Course project for **Programming for Modern Machine Learning**, group *Supervised Learning 2* (Han Dai, Phuong Uyen Pham).
+Course project for **Programming for Modern Machine Learning**, group *Supervised Learning 2* (Han Dai, Phuong Uyen Pham, Amira Bessadi).
 
-We predict whether a TripAdvisor hotel review gives **5 stars** and explain the models to find which hotel aspects and words drive a top rating. Every model is evaluated on hotels it never saw during training.
+We predict whether a hotel review/feedback gives **5 stars** and explain the models to find which hotel aspects and words drive a top rating. Every model is evaluated on hotels it never saw during training.
 
 ## Research questions
 
