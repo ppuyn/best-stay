@@ -1,0 +1,29 @@
+[project]
+name = "best-stay"
+version = "0.1.0"
+description = "What makes the best stay? Predicting and explaining 5-star TripAdvisor hotel reviews."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=2.19",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pyarrow>=15",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "shap>=0.45",
+    "xgboost>=2.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "jupyter>=1.0",
+    "nbconvert>=7.16",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
